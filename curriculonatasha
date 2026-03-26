@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Natasha Silva e Souza</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .header .contact {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #f0f0f0;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .job {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .job::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            width: 8px;
+            height: 8px;
+            background: #667eea;
+            border-radius: 50%;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #333;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .company {
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .period {
+            color: #888;
+            font-size: 0.95em;
+            margin-bottom: 10px;
+        }
+
+        .job-desc {
+            list-style: none;
+        }
+
+        .job-desc li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .job-desc li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-item {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .skills {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .print-friendly {
+            display: none;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                max-width: none;
+            }
+            
+            .print-friendly {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Natasha Silva e Souza</h1>
+            <div class="contact">
+                natashasouza26@gmail.com | +55 35 9101-2556 | 
+                Conjunto Residencial Santa Cruz 21, Varginha - MG, CEP 37002-095
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>Resumo Profissional</h2>
+                <p>Profissional eficiente com fortes habilidades interpessoais e experiência em administração, almoxarifado e vendas. Expertise em organização de documentos, controle de estoque, conferência fiscal e suporte administrativo, contribuindo para otimização de processos e excelência no atendimento. Buscando oportunidades na área administrativa para aplicar conhecimentos em Excel, gestão de dados e trabalho em equipe.</p>
+            </div>
+
+            <div class="section">
+                <h2>Experiência Profissional</h2>
+                
+                <div class="job">
+                    <div class="job-title">Vendedora</div>
+                    <div class="company">AMT Comércio de Artigos LTDA - Varginha, MG</div>
+                    <div class="period">06/2025 - Atualmente</div>
+                    <ul class="job-desc">
+                        <li>Atendimento ao cliente com foco em vendas e suporte administrativo.</li>
+                        <li>Controle de pedidos, emissão de notas fiscais e organização de estoque.</li>
+                        <li>Suporte à equipe em rotinas administrativas e relacionamento interpessoal.</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">Auxiliar Administrativo</div>
+                    <div class="company">Forte Terra Planagem Ltda - Três Pontas, MG</div>
+                    <div class="period">10/2024 - 01/2025</div>
+                    <ul class="job-desc">
+                        <li>Conferência de notas fiscais, faturas e boletos para otimização do departamento financeiro.</li>
+                        <li>Organização e arquivamento de documentos para acesso rápido e eficiente.</li>
+                        <li>Atualização de planilhas Excel com controle de registros e contatos empresariais.</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">Almoxarife</div>
+                    <div class="company">Fazendas Giovani Miari Administração e Participações Ltda - Três Pontas, MG</div>
+                    <div class="period">01/2021 - 09/2024</div>
+                    <ul class="job-desc">
+                        <li>Conferência de inventários e controle de estoque para movimentação ágil de itens.</li>
+                        <li>Recebimento e verificação de notas fiscais, garantindo precisão logística.</li>
+                        <li>Separação de produtos por pedidos e distribuição para departamentos.</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">Rastreabilidade de Café</div>
+                    <div class="company">Fazendas Giovani Miari Administração e Participações Ltda - Três Pontas, MG</div>
+                    <div class="period">05/2019 - 01/2021</div>
+                    <ul class="job-desc">
+                        <li>Rastreamento de lotes de café da produção ao consumidor final, assegurando transparência e qualidade.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Formação Acadêmica</h2>
+                <div class="job">
+                    <div class="job-title">Curso de Auxiliar de Farmácia e Drogaria</div>
+                    <div class="company">Mix Cursos - Três Pontas, MG</div>
+                </div>
+                <div class="job">
+                    <div class="job-title">Curso de Tecnologia Evolua 2 (8 horas)</div>
+                    <div class="company">Mix Cursos - Três Pontas, MG</div>
+                </div>
+                <div class="job">
+                    <div class="job-title">Ensino Médio Completo</div>
+                    <div class="company">Escola Estadual Presidente Tancredo Neves - Três Pontas, MG</div>
+                    <div class="period">(Concluído em 11/2017)</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Habilidades e Competências</h2>
+                <div class="skills">
+                    <div class="skill-item">
+                        <strong>Excel & Office</strong><br>
+                        Planilhas avançadas, organização de dados
+                    </div>
+                    <div class="skill-item">
+                        <strong>Gestão Administrativa</strong><br>
+                        Controle de estoque, notas fiscais, arquivamento
+                    </div>
+                    <div class="skill-item">
+                        <strong>Atendimento</strong><br>
+                        Relacionamento interpessoal, suporte ao cliente
+                    </div>
+                    <div class="skill-item">
+                        <strong>Organização</strong><br>
+                        Processos logísticos, otimização de rotinas
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="print-friendly" style="text-align: center; margin-top: 20px; padding: 20px; background: #f0f0f0;">
+        <button onclick="window.print()" style="background: #667eea; color: white; border: none; padding: 12px 30px; border-radius: 25px; font-size: 16px; cursor: pointer;">
+            📄 Imprimir Currículo
+        </button>
+    </div>
+
+    <script>
+        // Animação suave ao scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        // Inicialização da animação
+        document.querySelectorAll('.section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'all 0.6s ease';
+        });
+    </script>
+</body>
+</html>
